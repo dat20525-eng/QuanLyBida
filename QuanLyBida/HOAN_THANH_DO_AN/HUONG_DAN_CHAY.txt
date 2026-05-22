@@ -1,0 +1,32 @@
+HUONG DAN CHAY PROJECT
+
+1. Mo file solution/project bang Visual Studio.
+2. Chay project.
+3. Dang nhap bang tai khoan mau:
+   - admin / 123
+   - nhanvien / 123
+
+CAC CHUC NANG DA BO SUNG:
+- Dang nhap kiem tra tai khoan.
+- Dang ky tai khoan nhan vien.
+- Dat ban: chon ban, nhap ten khach, so dien thoai, luu gio vao.
+- Quan ly ban: hien thi ban trong/dang choi bang mau.
+- Them mon/dich vu vao tung ban.
+- Thanh toan: tinh tien gio + dich vu, luu hoa don, tra ban ve trang thai trong.
+- Doanh thu: loc hoa don theo ngay va tinh tong doanh thu.
+
+LUU Y:
+- Ban nay dung file XML luu du lieu tu dong trong AppData de ban chay nhanh, khong can cai SQL ngay.
+- Neu thay yeu cau SQL Server, dung file QuanLyBida_SQL_Server.sql trong thu muc nay de tao database va dua vao bao cao.
+- Tai khoan mac dinh: admin / 123.
+
+DU LIEU XML NAM O:
+%AppData%\QuanLyBidaWinForms\data.xml
+Neu muon reset du lieu, xoa file data.xml roi chay lai chuong trinh.
+
+CAP NHAT THEM THEO YEU CAU:
+- Dang nhap phan quyen: admin/123 co quyen quan ly nhan vien va bang luong; nhanvien/123 chi dung chuc nang ban, thanh toan, hoa don.
+- Menu moi co: Nhan Vien, Bang Luong, In Hoa Don.
+- Form Quan Ly Nhan Vien cho phep them/sua/xoa nhan vien.
+- Bang Luong tinh: Luong co ban + So ca x 120000 + Thuong - Phat.
+- Report/In Hoa Don: loc hoa don da thanh toan, xem mau hoa don va in bang Print Preview.

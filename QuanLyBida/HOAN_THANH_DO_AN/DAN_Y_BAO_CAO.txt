@@ -1,0 +1,25 @@
+TEN DE TAI: XAY DUNG PHAN MEM QUAN LY QUAN BIDA
+
+CHUONG 1: GIOI THIEU
+- Ly do chon de tai
+- Muc tieu de tai
+- Cong nghe su dung: C#, Windows Forms, .NET Framework, SQL Server/XML
+
+CHUONG 2: PHAN TICH HE THONG
+- Tac nhan: Admin, Nhan vien
+- Use case: Dang nhap, Dang ky, Dat ban, Quan ly ban, Them dich vu, Thanh toan, Xem doanh thu
+
+CHUONG 3: THIET KE
+- Thiet ke giao dien cac form
+- Thiet ke bang du lieu: TaiKhoan, BanBida, DatBan, HoaDon
+- Luong xu ly nghiep vu
+
+CHUONG 4: CAI DAT
+- Mo ta cac form
+- Hinh anh chuong trinh
+- Code xu ly chinh: dang nhap, dat ban, thanh toan, doanh thu
+
+CHUONG 5: KET LUAN
+- Ket qua dat duoc
+- Han che
+- Huong phat trien: ket noi SQL Server that, in hoa don PDF, phan quyen admin chi tiet

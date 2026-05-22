@@ -1,0 +1,50 @@
+CREATE DATABASE QuanLyBida;
+GO
+USE QuanLyBida;
+GO
+CREATE TABLE TaiKhoan(
+    Id INT IDENTITY(1,1) PRIMARY KEY,
+    Username NVARCHAR(50) NOT NULL UNIQUE,
+    Password NVARCHAR(50) NOT NULL,
+    Role NVARCHAR(20) NOT NULL
+);
+CREATE TABLE NhanVien(
+    MaNV INT IDENTITY(1,1) PRIMARY KEY,
+    HoTen NVARCHAR(100) NOT NULL,
+    SDT NVARCHAR(20),
+    ChucVu NVARCHAR(50),
+    LuongCoBan FLOAT NOT NULL DEFAULT 0,
+    SoCa INT NOT NULL DEFAULT 0,
+    Thuong FLOAT NOT NULL DEFAULT 0,
+    Phat FLOAT NOT NULL DEFAULT 0
+);
+CREATE TABLE BanBida(
+    MaBan INT PRIMARY KEY,
+    TenBan NVARCHAR(50) NOT NULL,
+    TrangThai NVARCHAR(30) NOT NULL,
+    GiaTheoGio FLOAT NOT NULL
+);
+CREATE TABLE DatBan(
+    Id INT IDENTITY(1,1) PRIMARY KEY,
+    MaBan INT NOT NULL FOREIGN KEY REFERENCES BanBida(MaBan),
+    TenKhach NVARCHAR(100) NOT NULL,
+    SDT NVARCHAR(20),
+    GioBatDau DATETIME NOT NULL
+);
+CREATE TABLE HoaDon(
+    MaHD INT IDENTITY(1,1) PRIMARY KEY,
+    MaBan INT NOT NULL,
+    TenKhach NVARCHAR(100),
+    GioVao DATETIME NOT NULL,
+    GioRa DATETIME NOT NULL,
+    TienBan FLOAT NOT NULL,
+    TienDichVu FLOAT NOT NULL,
+    TongTien FLOAT NOT NULL
+);
+INSERT INTO TaiKhoan(Username,Password,Role) VALUES (N'admin',N'123',N'Admin'),(N'nhanvien',N'123',N'NhanVien');
+INSERT INTO NhanVien(HoTen,SDT,ChucVu,LuongCoBan,SoCa,Thuong,Phat) VALUES
+(N'Nguyễn Văn An',N'0901000001',N'Quản lý',6500000,26,500000,0),
+(N'Trần Minh Bình',N'0901000002',N'Nhân viên',4200000,24,200000,0);
+INSERT INTO BanBida(MaBan,TenBan,TrangThai,GiaTheoGio) VALUES
+(1,N'Bàn 1',N'Trống',50000),(2,N'Bàn 2',N'Trống',50000),(3,N'Bàn 3',N'Trống',50000),(4,N'Bàn 4',N'Trống',50000),(5,N'Bàn 5',N'Trống',50000),
+(6,N'Bàn 6',N'Trống',50000),(7,N'Bàn 7',N'Trống',50000),(8,N'Bàn 8',N'Trống',50000),(9,N'Bàn 9',N'Trống',50000),(10,N'Bàn 10',N'Trống',50000);
